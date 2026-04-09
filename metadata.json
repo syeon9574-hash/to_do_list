@@ -1,0 +1,5 @@
+{
+  "name": "Smart TODO",
+  "description": "Google 로그인을 지원하는 직관적인 디자인의 할 일 관리 앱",
+  "requestFramePermissions": []
+}
